@@ -1,6 +1,6 @@
 Package: sits
 Type: Package
-Version: 1.5.3-1
+Version: 1.5.3-2
 Title: Satellite Image Time Series Analysis for Earth Observation Data
         Cubes
 Authors@R: c(person('Rolf', 'Simoes', role = c('aut'), email = 'rolfsimoes@gmail.com'),
@@ -63,7 +63,7 @@ Config/testthat/edition: 3
 Config/testthat/parallel: false
 Config/testthat/start-first: cube, raster, regularize, data, ml
 LinkingTo: Rcpp, RcppArmadillo
-RoxygenNote: 7.3.2
+RoxygenNote: 7.3.3
 Collate: 'api_accessors.R' 'api_accuracy.R' 'api_apply.R' 'api_band.R'
         'api_bayts.R' 'api_bbox.R' 'api_block.R' 'api_check.R'
         'api_chunks.R' 'api_classify.R' 'api_clean.R' 'api_cluster.R'
@@ -119,7 +119,7 @@ Collate: 'api_accessors.R' 'api_accuracy.R' 'api_apply.R' 'api_band.R'
         'sits_validate.R' 'sits_view.R' 'sits_variance.R' 'sits_xlsx.R'
         'zzz.R'
 NeedsCompilation: yes
-Packaged: 2025-09-03 14:53:51 UTC; gilbertocamara
+Packaged: 2025-10-07 20:21:14 UTC; gilberto
 Author: Rolf Simoes [aut],
   Gilberto Camara [aut, cre, ths],
   Felipe Souza [aut],
@@ -138,4 +138,4 @@ Author: Rolf Simoes [aut],
   Renato Assuncao [ctb],
   Ricardo Cartaxo [ctb]
 Repository: CRAN
-Date/Publication: 2025-09-03 18:20:02 UTC
+Date/Publication: 2025-10-07 21:00:02 UTC

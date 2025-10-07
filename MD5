@@ -1,4 +1,4 @@
-a5c3893335cc2dd91906565062b50dca *DESCRIPTION
+1a249b4e3326120d03d68c82f24c7816 *DESCRIPTION
 e1536e39403eb243374a9a91c603648a *NAMESPACE
 120ecc75d553156edf16ad8d4fa5adae *NEWS.md
 b2ba533abb67598dddb529fa81b09a6c *R/RcppExports.R
@@ -136,7 +136,7 @@ f349d87bfb5fccc671bf83148fab626f *R/sits_histogram.R
 94dfa8006dbbe2f480ee818db7d0188b *R/sits_label_classification.R
 5ad357758a43c9c1af4e2dc569406699 *R/sits_labels.R
 fc477e8a9ee868f058d7e398e60a2436 *R/sits_lighttae.R
-af7195a4321bc2cec87b1ff659a51554 *R/sits_lstm_fcn.R
+5e1bc4aac88f80e540d00298478d033b *R/sits_lstm_fcn.R
 0177fc5b09e9769846c7caa0f91be012 *R/sits_machine_learning.R
 9664c0e86ac574b2627909fa9e653809 *R/sits_merge.R
 6d5e67393d41bfef7bf8f0d9e65a24b4 *R/sits_mixture_model.R
@@ -429,13 +429,14 @@ f94eff8236bac550197ec63e005db7e1 *src/nnls_solver.cpp
 6b21d267f73e6f9f563a33e0bbbeb2bb *src/sampling.cpp
 7b1f3f4136c804a4652b3e7b6d8474e1 *src/sampling_window.cpp
 32c042294ca88d78105ebde087f3cc6a *src/sits_types.h
-80b0e92cf94d760be5709b993109ce18 *src/smooth.cpp
+15cc1b42dd78517f3a81fad1ab5f1889 *src/smooth.cpp
 a12b2a6067b0d677e3b7ed5eb40fc2c6 *src/smooth_bayes.cpp
 eccd8fc1568728a11b0cc0d2e9b953e8 *src/smooth_sgp.cpp
 ce62f618921fdceb18b05daada681c9b *src/smooth_whit.cpp
 f245fcbfe10b86152f80df19375c1859 *src/softmax.cpp
 581619413bfb29735d68350867aeb5d7 *src/uncertainty.cpp
 e89424eda71343574a2ec39223903053 *tests/testthat.R
+5cb27f5965f5f9bf285e69f6322eb271 *tests/testthat/Rplots.pdf
 1f3c846d75dd64bf83946802e6077cdc *tests/testthat/test-accuracy.R
 0c63253d12372e40606eb7418f41b594 *tests/testthat/test-active_learning.R
 9a14a4b700a8f7840400e79c3dd20793 *tests/testthat/test-api_block.R
@@ -478,7 +479,7 @@ af79ace090ab74b12d066901a1e497a1 *tests/testthat/test-internals.R
 50a805603c3bbb9da20496a6f9d0c240 *tests/testthat/test-labels.R
 eb38db20ffd74d3a7a1913aa25c72890 *tests/testthat/test-merge.R
 dd54535eee25cc5df94d682ad9a86f33 *tests/testthat/test-mixture_model.R
-34c2e5dd053ae3c9a8ee74d8b89a4b4d *tests/testthat/test-ml.R
+515cdbba0d0ca79da08dca9f4bf5f0bd *tests/testthat/test-ml.R
 634c72ae48d746f42c391ffcfcb7fb3f *tests/testthat/test-mosaic.R
 1259c6646cd5d0b888a1233da53aedf1 *tests/testthat/test-period.R
 5f90371e3f4b2ddfe1251f414ffc8615 *tests/testthat/test-plot.R
