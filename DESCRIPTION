@@ -1,6 +1,6 @@
 Package: sits
 Type: Package
-Version: 1.5.3-2
+Version: 1.5.4
 Title: Satellite Image Time Series Analysis for Earth Observation Data
         Cubes
 Authors@R: c(person('Rolf', 'Simoes', role = c('aut'), email = 'rolfsimoes@gmail.com'),
@@ -51,13 +51,13 @@ Imports: yaml (>= 2.3.0), dplyr (>= 1.1.0), grDevices, graphics, httr2
         0.4.0), parallel, purrr (>= 1.0.2), randomForest, Rcpp (>=
         1.1.0), rstac (>= 1.0.1), sf (>= 1.0-19), slider (>= 0.2.0),
         stats, terra (>= 1.8-54), tibble (>= 3.3.0), tidyr (>= 1.3.0),
-        tmap (>= 4.1), torch (>= 0.15.0), units, utils
+        tmap (>= 4.1), torch (>= 0.16.3), units, utils
 Suggests: aws.s3, caret, cli, cols4all (>= 0.8.0), covr, dendextend,
-        dtwclust, DiagrammeR, digest, e1071, exactextractr, FNN,
-        gdalcubes (>= 0.7.0), geojsonsf, ggplot2, jsonlite, kohonen (>=
-        3.0.11), lightgbm, methods, mgcv, nnet, openxlsx, parallelly,
-        proxy, randomForestExplainer, RColorBrewer, RcppArmadillo (>=
-        14.0.0), scales, spdep, stars, stringr, supercells (>= 1.0.0),
+        dtwclust, digest, e1071, exactextractr, FNN, gdalcubes (>=
+        0.7.0), geojsonsf, ggplot2, jsonlite, kohonen (>= 3.0.11),
+        lightgbm, methods, mgcv, nnet, openxlsx, parallelly, proxy,
+        randomForestExplainer, RColorBrewer, RcppArmadillo (>= 14.0.0),
+        scales, snic, spdep, stars, stringr, supercells (>= 1.0.0),
         testthat (>= 3.1.3), tools, xgboost
 Config/testthat/edition: 3
 Config/testthat/parallel: false
@@ -119,7 +119,7 @@ Collate: 'api_accessors.R' 'api_accuracy.R' 'api_apply.R' 'api_band.R'
         'sits_validate.R' 'sits_view.R' 'sits_variance.R' 'sits_xlsx.R'
         'zzz.R'
 NeedsCompilation: yes
-Packaged: 2025-10-07 20:21:14 UTC; gilberto
+Packaged: 2026-01-14 14:54:04 UTC; gilbertocamara
 Author: Rolf Simoes [aut],
   Gilberto Camara [aut, cre, ths],
   Felipe Souza [aut],
@@ -138,4 +138,4 @@ Author: Rolf Simoes [aut],
   Renato Assuncao [ctb],
   Ricardo Cartaxo [ctb]
 Repository: CRAN
-Date/Publication: 2025-10-07 21:00:02 UTC
+Date/Publication: 2026-01-14 15:30:02 UTC
